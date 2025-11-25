@@ -1,0 +1,11 @@
+{
+  "name": "query-manager",
+  "version": "1.0.0",
+  "main": "index.js",
+  "keywords": [],
+  "author": "Ali Qavi",
+  "license": "ISC",
+  "dependencies": {
+    "@tanstack/query-core": "^5.66.11"
+  }
+}
